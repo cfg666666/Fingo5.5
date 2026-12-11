@@ -6,6 +6,12 @@ Fingo5.5 是一个个人实验项目：用数据蒸馏 + QLoRA 微调，在免�
 
 > 这是第三版（v3）。身份样本大幅加权后，它终于知道自己叫 Fingo5.5 了。别拿它当生产模型。
 
+## v4（3B，最新）
+
+Fingo5.5 是 Find + Go 的个人微调模型。3B v4 版基于 Qwen2.5-3B-Instruct，以 1694 条数据训练，身份谦逊温柔陪聊。
+
+GGUF 下载：[Kaggle：kaggle-convert-3b-v4](https://www.kaggle.com/code/djl2006111/kaggle-convert-3b-v4/output)
+
 ## 推理测试（v3 实测）
 
 ```
